@@ -50,14 +50,13 @@ Trước khi bắt đầu đóng góp, hãy chạy kịch bản khởi tạo mô
 
 * **Đối với Linux / macOS (Bash Shell)**:
   ```bash
-  chmod +x scripts/setup_bash.sh
-  ./scripts/setup_bash.sh
-  # Hoặc lệnh nhanh: ./setup.sh
+  chmod +x setup_bash.sh
+  ./setup_bash.sh
   ```
 
 * **Đối với Windows (PowerShell)**:
   ```powershell
-  .\scripts\setup_powershell.ps1
+  .\setup_powershell.ps1
   ```
 
 ### Bước 2: Tạo Feature Branch Mới Từ `main`

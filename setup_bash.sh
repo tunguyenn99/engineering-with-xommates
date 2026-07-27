@@ -14,7 +14,7 @@ echo "✅ Python 3 detected: $(python3 --version)"
 
 # 2. Grant executable permissions to scripts
 echo "🔑 Setting executable permissions for scripts..."
-chmod +x scripts/*.sh scripts/*.py 2>/dev/null || true
+chmod +x setup_bash.sh scripts/*.py 2>/dev/null || true
 
 # 3. Create virtual environment if ensurepip is available
 if python3 -m venv --help &> /dev/null; then
